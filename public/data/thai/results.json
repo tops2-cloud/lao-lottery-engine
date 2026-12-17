@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T17:55:13.743Z",
+  "builtAt": "2026-12-17T18:37:14.031Z",
   "market": {
     "id": "thai",
     "name": "หวยไทย",
@@ -26,9 +26,44 @@
     }
   },
   "counts": {
-    "single": 268
+    "single": 269
   },
   "draws": [
+    {
+      "date": "2026-12-17",
+      "weekday": 4,
+      "weekdayTh": "พฤหัสบดี",
+      "group": "mid",
+      "groupTh": "งวดกลางเดือน",
+      "status": "single",
+      "usable": true,
+      "top3": "203",
+      "top2": "03",
+      "bottom2": "01",
+      "first": "605203",
+      "bottom3": [
+        "766",
+        "062",
+        "747",
+        "703"
+      ],
+      "front3": [
+        "766",
+        "062"
+      ],
+      "last3": [
+        "747",
+        "703"
+      ],
+      "sources": {
+        "archive": "203/01"
+      },
+      "voters": [
+        "archive"
+      ],
+      "independentSources": 1,
+      "issues": []
+    },
     {
       "date": "2026-12-01",
       "weekday": 2,
