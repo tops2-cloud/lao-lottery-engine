@@ -1,6 +1,14 @@
 {
-  "builtAt": "2026-12-24T07:50:36.395Z",
+  "builtAt": "2026-12-24T12:24:55.872Z",
   "entries": [
+    {
+      "date": "2027-01-02",
+      "drawDate": "2027-01-02",
+      "lockedAt": "2026-12-24T12:24:55.872Z",
+      "onTime": true,
+      "hash": "25d33cf4bc78d150",
+      "status": "pending"
+    },
     {
       "date": "2026-12-16",
       "drawDate": "2026-12-17",
