@@ -1,5 +1,8 @@
 'use strict';
 
+// Bump on every change: build +1 always; version patch for fixes, minor for features.
+const APP_VERSION = { version: '1.0.0', build: 1, date: '2026-12-25' };
+
 const CAT_TH = { top3: '3 ตัวบน', bottom3: '3 ตัวล่าง', top2: '2 ตัวบน', bottom2: '2 ตัวล่าง' };
 const CAT_SHORT = { top3: 'บน', bottom3: '3ล่าง', top2: '2บน', bottom2: 'ล่าง' };
 const STATUS_TH = {
@@ -749,6 +752,8 @@ async function route() {
   await render();
   refreshMarket(mk);
 }
+
+document.getElementById('ver').textContent = `เวอร์ชัน ${APP_VERSION.version} · build ${APP_VERSION.build} · ${APP_VERSION.date}`;
 
 window.addEventListener('hashchange', () => { route(); window.scrollTo(0, 0); });
 route();

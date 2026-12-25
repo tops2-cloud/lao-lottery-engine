@@ -1,6 +1,8 @@
 {
   "name": "lao-lottery-engine",
   "version": "1.0.0",
+  "build": 1,
+  "buildDate": "2026-12-25",
   "private": true,
   "description": "ระบบวิเคราะห์และ backtest หวยลาวพัฒนา แบบตรวจสอบย้อนหลังได้",
   "license": "MIT",
