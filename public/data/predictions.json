@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-30T08:35:28.681Z",
+  "builtAt": "2026-12-30T13:55:03.387Z",
   "entries": [
     {
       "date": "2026-12-25",
@@ -1201,7 +1201,7 @@
       "lockedAt": "2026-12-08T06:21:47.788Z",
       "onTime": true,
       "hash": "ba5ddf4ac80d76fb",
-      "status": "verified",
+      "status": "majority",
       "actual": {
         "top3": "215",
         "top2": "15",
@@ -1400,7 +1400,7 @@
       "lockedAt": "2026-12-06T01:58:36.076Z",
       "onTime": true,
       "hash": "20ec9f53777363a3",
-      "status": "verified",
+      "status": "majority",
       "actual": {
         "top3": "683",
         "top2": "83",
@@ -1599,7 +1599,7 @@
       "lockedAt": "2026-12-03T15:55:52.586Z",
       "onTime": true,
       "hash": "570c4521dd4085b0",
-      "status": "verified",
+      "status": "majority",
       "actual": {
         "top3": "354",
         "top2": "54",
@@ -1798,7 +1798,7 @@
       "lockedAt": "2026-12-02T10:03:14.542Z",
       "onTime": true,
       "hash": "a2b45206a8bc2524",
-      "status": "verified",
+      "status": "majority",
       "actual": {
         "top3": "972",
         "top2": "72",

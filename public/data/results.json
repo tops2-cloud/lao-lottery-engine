@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-30T08:35:28.681Z",
+  "builtAt": "2026-12-30T13:55:03.387Z",
   "market": {
     "id": "lao",
     "name": "หวยลาว",
@@ -37,11 +37,36 @@
   },
   "counts": {
     "single": 258,
-    "verified": 270,
-    "majority": 2,
+    "verified": 263,
+    "majority": 10,
     "no_draw": 1
   },
   "draws": [
+    {
+      "date": "2026-12-30",
+      "weekday": 3,
+      "weekdayTh": "พุธ",
+      "group": "3",
+      "groupTh": "วันพุธ",
+      "status": "verified",
+      "usable": true,
+      "last4": "1496",
+      "top3": "496",
+      "top2": "96",
+      "bottom2": "14",
+      "sources": {
+        "lottoth": "496/14",
+        "phonhuay": "496/14",
+        "saihuay": "496/14"
+      },
+      "voters": [
+        "lottoth",
+        "phonhuay",
+        "saihuay"
+      ],
+      "independentSources": 3,
+      "issues": []
+    },
     {
       "date": "2026-12-29",
       "weekday": 2,
@@ -55,14 +80,16 @@
       "top2": "49",
       "bottom2": "16",
       "sources": {
+        "lottoth": "649/16",
         "phonhuay": "649/16",
         "saihuay": "649/16"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {
@@ -78,14 +105,16 @@
       "top2": "54",
       "bottom2": "34",
       "sources": {
+        "lottoth": "454/34",
         "phonhuay": "454/34",
         "saihuay": "454/34"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {
@@ -101,14 +130,16 @@
       "top2": "92",
       "bottom2": "49",
       "sources": {
+        "lottoth": "992/49",
         "phonhuay": "992/49",
         "saihuay": "992/49"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {
@@ -124,14 +155,16 @@
       "top2": "67",
       "bottom2": "83",
       "sources": {
+        "lottoth": "367/83",
         "phonhuay": "367/83",
         "saihuay": "367/83"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {
@@ -147,14 +180,16 @@
       "top2": "93",
       "bottom2": "05",
       "sources": {
+        "lottoth": "593/05",
         "phonhuay": "593/05",
         "saihuay": "593/05"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {
@@ -163,13 +198,14 @@
       "weekdayTh": "อังคาร",
       "group": "2",
       "groupTh": "วันอังคาร",
-      "status": "verified",
+      "status": "majority",
       "usable": true,
       "last4": "8107",
       "top3": "107",
       "top2": "07",
       "bottom2": "81",
       "sources": {
+        "lottoth": "งด",
         "phonhuay": "107/81",
         "saihuay": "107/81"
       },
@@ -177,8 +213,11 @@
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
-      "issues": []
+      "independentSources": 3,
+      "issues": [
+        "ผลหวย.com, Saihuay ให้ 107 / 81",
+        "LottoTH ให้ งดออกผล"
+      ]
     },
     {
       "date": "2026-12-21",
@@ -193,14 +232,16 @@
       "top2": "40",
       "bottom2": "19",
       "sources": {
+        "lottoth": "940/19",
         "phonhuay": "940/19",
         "saihuay": "940/19"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {
@@ -216,14 +257,16 @@
       "top2": "15",
       "bottom2": "32",
       "sources": {
+        "lottoth": "215/32",
         "phonhuay": "215/32",
         "saihuay": "215/32"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {
@@ -239,14 +282,16 @@
       "top2": "07",
       "bottom2": "87",
       "sources": {
+        "lottoth": "707/87",
         "phonhuay": "707/87",
         "saihuay": "707/87"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {
@@ -262,14 +307,16 @@
       "top2": "75",
       "bottom2": "08",
       "sources": {
+        "lottoth": "875/08",
         "phonhuay": "875/08",
         "saihuay": "875/08"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {
@@ -285,14 +332,16 @@
       "top2": "96",
       "bottom2": "41",
       "sources": {
+        "lottoth": "196/41",
         "phonhuay": "196/41",
         "saihuay": "196/41"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {
@@ -308,14 +357,16 @@
       "top2": "40",
       "bottom2": "56",
       "sources": {
+        "lottoth": "640/56",
         "phonhuay": "640/56",
         "saihuay": "640/56"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {
@@ -324,13 +375,14 @@
       "weekdayTh": "ศุกร์",
       "group": "5",
       "groupTh": "วันศุกร์",
-      "status": "verified",
+      "status": "majority",
       "usable": true,
       "last4": "2909",
       "top3": "909",
       "top2": "09",
       "bottom2": "29",
       "sources": {
+        "lottoth": "งด",
         "phonhuay": "909/29",
         "saihuay": "909/29"
       },
@@ -338,8 +390,11 @@
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
-      "issues": []
+      "independentSources": 3,
+      "issues": [
+        "ผลหวย.com, Saihuay ให้ 909 / 29",
+        "LottoTH ให้ งดออกผล"
+      ]
     },
     {
       "date": "2026-12-10",
@@ -347,13 +402,14 @@
       "weekdayTh": "พฤหัสบดี",
       "group": "4",
       "groupTh": "วันพฤหัสบดี",
-      "status": "verified",
+      "status": "majority",
       "usable": true,
       "last4": "3838",
       "top3": "838",
       "top2": "38",
       "bottom2": "38",
       "sources": {
+        "lottoth": "งด",
         "phonhuay": "838/38",
         "saihuay": "838/38"
       },
@@ -361,8 +417,11 @@
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
-      "issues": []
+      "independentSources": 3,
+      "issues": [
+        "ผลหวย.com, Saihuay ให้ 838 / 38",
+        "LottoTH ให้ งดออกผล"
+      ]
     },
     {
       "date": "2026-12-09",
@@ -370,13 +429,14 @@
       "weekdayTh": "พุธ",
       "group": "3",
       "groupTh": "วันพุธ",
-      "status": "verified",
+      "status": "majority",
       "usable": true,
       "last4": "9223",
       "top3": "223",
       "top2": "23",
       "bottom2": "92",
       "sources": {
+        "lottoth": "งด",
         "phonhuay": "223/92",
         "saihuay": "223/92"
       },
@@ -384,8 +444,11 @@
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
-      "issues": []
+      "independentSources": 3,
+      "issues": [
+        "ผลหวย.com, Saihuay ให้ 223 / 92",
+        "LottoTH ให้ งดออกผล"
+      ]
     },
     {
       "date": "2026-12-08",
@@ -393,13 +456,14 @@
       "weekdayTh": "อังคาร",
       "group": "2",
       "groupTh": "วันอังคาร",
-      "status": "verified",
+      "status": "majority",
       "usable": true,
       "last4": "3215",
       "top3": "215",
       "top2": "15",
       "bottom2": "32",
       "sources": {
+        "lottoth": "งด",
         "phonhuay": "215/32",
         "saihuay": "215/32"
       },
@@ -407,8 +471,11 @@
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
-      "issues": []
+      "independentSources": 3,
+      "issues": [
+        "ผลหวย.com, Saihuay ให้ 215 / 32",
+        "LottoTH ให้ งดออกผล"
+      ]
     },
     {
       "date": "2026-12-07",
@@ -416,13 +483,14 @@
       "weekdayTh": "จันทร์",
       "group": "1",
       "groupTh": "วันจันทร์",
-      "status": "verified",
+      "status": "majority",
       "usable": true,
       "last4": "5683",
       "top3": "683",
       "top2": "83",
       "bottom2": "56",
       "sources": {
+        "lottoth": "งด",
         "phonhuay": "683/56",
         "saihuay": "683/56"
       },
@@ -430,8 +498,11 @@
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
-      "issues": []
+      "independentSources": 3,
+      "issues": [
+        "ผลหวย.com, Saihuay ให้ 683 / 56",
+        "LottoTH ให้ งดออกผล"
+      ]
     },
     {
       "date": "2026-12-04",
@@ -439,13 +510,14 @@
       "weekdayTh": "ศุกร์",
       "group": "5",
       "groupTh": "วันศุกร์",
-      "status": "verified",
+      "status": "majority",
       "usable": true,
       "last4": "0354",
       "top3": "354",
       "top2": "54",
       "bottom2": "03",
       "sources": {
+        "lottoth": "งด",
         "phonhuay": "354/03",
         "saihuay": "354/03"
       },
@@ -453,8 +525,11 @@
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
-      "issues": []
+      "independentSources": 3,
+      "issues": [
+        "ผลหวย.com, Saihuay ให้ 354 / 03",
+        "LottoTH ให้ งดออกผล"
+      ]
     },
     {
       "date": "2026-12-03",
@@ -462,13 +537,14 @@
       "weekdayTh": "พฤหัสบดี",
       "group": "4",
       "groupTh": "วันพฤหัสบดี",
-      "status": "verified",
+      "status": "majority",
       "usable": true,
       "last4": "2972",
       "top3": "972",
       "top2": "72",
       "bottom2": "29",
       "sources": {
+        "lottoth": "งด",
         "phonhuay": "972/29",
         "saihuay": "972/29"
       },
@@ -476,8 +552,11 @@
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
-      "issues": []
+      "independentSources": 3,
+      "issues": [
+        "ผลหวย.com, Saihuay ให้ 972 / 29",
+        "LottoTH ให้ งดออกผล"
+      ]
     },
     {
       "date": "2026-12-02",
@@ -488,12 +567,14 @@
       "status": "no_draw",
       "usable": false,
       "sources": {
+        "lottoth": "งด",
         "saihuay": "งด"
       },
       "voters": [
+        "lottoth",
         "saihuay"
       ],
-      "independentSources": 1,
+      "independentSources": 2,
       "issues": []
     },
     {
@@ -509,14 +590,16 @@
       "top2": "37",
       "bottom2": "17",
       "sources": {
+        "lottoth": "737/17",
         "phonhuay": "737/17",
         "saihuay": "737/17"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {
@@ -532,14 +615,16 @@
       "top2": "05",
       "bottom2": "07",
       "sources": {
+        "lottoth": "705/07",
         "phonhuay": "705/07",
         "saihuay": "705/07"
       },
       "voters": [
+        "lottoth",
         "phonhuay",
         "saihuay"
       ],
-      "independentSources": 2,
+      "independentSources": 3,
       "issues": []
     },
     {

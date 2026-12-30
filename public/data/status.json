@@ -1,12 +1,12 @@
 {
   "target": {
-    "date": "2026-12-30",
-    "weekday": 3,
-    "weekdayTh": "พุธ",
-    "group": "3",
-    "groupTh": "วันพุธ"
+    "date": "2026-12-31",
+    "weekday": 4,
+    "weekdayTh": "พฤหัสบดี",
+    "group": "4",
+    "groupTh": "วันพฤหัสบดี"
   },
-  "closeAt": "2026-12-30T13:15:00.000Z",
+  "closeAt": "2026-12-31T13:15:00.000Z",
   "locked": false,
   "drawTime": "20:30",
   "close": "20:15"
