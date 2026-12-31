@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-31T08:33:41.938Z",
+  "builtAt": "2026-12-31T17:25:04.300Z",
   "market": {
     "id": "lao",
     "name": "หวยลาว",
@@ -37,11 +37,34 @@
   },
   "counts": {
     "single": 258,
-    "verified": 263,
+    "verified": 264,
     "majority": 10,
     "no_draw": 1
   },
   "draws": [
+    {
+      "date": "2026-12-31",
+      "weekday": 4,
+      "weekdayTh": "พฤหัสบดี",
+      "group": "4",
+      "groupTh": "วันพฤหัสบดี",
+      "status": "verified",
+      "usable": true,
+      "last4": "5142",
+      "top3": "142",
+      "top2": "42",
+      "bottom2": "51",
+      "sources": {
+        "phonhuay": "142/51",
+        "saihuay": "142/51"
+      },
+      "voters": [
+        "phonhuay",
+        "saihuay"
+      ],
+      "independentSources": 2,
+      "issues": []
+    },
     {
       "date": "2026-12-30",
       "weekday": 3,
